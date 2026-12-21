@@ -14,7 +14,7 @@ Sources checked by Instinct (an AI assistant) on 18 November 2026:
 - GitHub: https://github.com/irvan-putra
 - Luma: https://luma.com/user/irvanipy
 
-Career/education dates follow the current public LinkedIn profile. Career responsibilities, community periods, skills and CGPA were also checked by Instinct (an AI assistant) against the CV supplied by the owner on 18 November 2026. The original PDF remains private because it includes contact fields. No original CV download is hosted in this repository. No private conversations, personal plans, account data, contact list or live status tracking is included. The portrait is re-encoded without original metadata. Pages serves `docs/`.
+Career/education dates follow the current public LinkedIn profile. Career responsibilities, community periods, skills and CGPA were also checked by Instinct (an AI assistant) against the CV supplied by the owner on 18 November 2026. The original PDF remains private because it includes contact fields. No original CV download is hosted in this repository. No private conversations, personal plans, account data or contact list is included. The page carries one date, marked in `docs/index.html` between `last-seen:start` and `last-seen:end`: the last message the owner sent Instinct, rewritten once a day. It is a last-seen date, not a location or a device reading, and nothing else about his activity is tracked. The portrait is re-encoded without original metadata. Pages serves `docs/`.
 
 ---
 
